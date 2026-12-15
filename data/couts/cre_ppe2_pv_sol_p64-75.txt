@@ -1,0 +1,445 @@
+
+===== page 64 =====
+Etat des lieux et premiers enseignements tirés à fin 2023 des résultats des appels 
+d’offres « PPE2 » éoliens terrestres et photovoltaïques 
+Septembre 2024 
+ 64/104 
+ 
+Figure 53 : Répartition de la puissance installée cumulée retenue par fabricant de modules 
+photovoltaïques (pourcentage de la puissance cumulée retenue) – PV Sol 
+Les trois fabricants les plus sollicités devraient être les sociétés chinoises Jinko Solar, JA Solar et 
+DMEGC Solar, qui représentent respectivement 36,1 %, 12,1 % et 11,1 % de la puissance cumulée 
+retenue. 
+ 
+4.6. Prix proposés par les projets retenus 
+Depuis le développement des premières installations photovoltaïques en France dans les années 2000 
+et la fin des années 2010, la filière photovoltaïque a bénéficié d’une baisse importante de ses coûts. 
+Cette tendance - observée à l’occasion des deux rapports de 2024 et 2019 susmentionnés – ne s’est 
+pas poursuivie entre 2021 et 2023, dans une période de crise énergétique et de forte inflation des coûts.  
+Ainsi, le prix moyen pondéré par la puissance installée des dossiers photovoltaïques au sol retenus a 
+connu une forte hausse depuis le lancement des appels d’offres PPE2 en 2021 (+ 39 % de hausse entre 
+les périodes organisées fin 2021 et fin 2023). 
+La Figure 54 ci-dessous présente l’évolution des prix moyens pondérés des dossiers retenus pour 
+chaque période d’appels d’offres et les compare avec les résultats de l’appel d’offres précédent, portant 
+sur des installations photovoltaïques au sol comparables (« CRE4 PV Sol »)105.  
+ 
+ 
+105  AO CRE4 PV Sol, familles de candidature 1 et 2 uniquement. 
+
+===== page 65 =====
+Etat des lieux et premiers enseignements tirés à fin 2023 des résultats des appels 
+d’offres « PPE2 » éoliens terrestres et photovoltaïques 
+Septembre 2024 
+ 65/104 
+ 
+Figure 54 : Évolution du prix moyen pondéré des dossiers retenus par rapport à l’appel d’offres 
+précédent portant sur des installations comparables106 – PV Sol 
+Comme déjà précisé en partie 2, les cahiers des charges prévoient, depuis la 3e période de l’appel 
+d’offres PPE2 PV Sol (période de dépôt des candidatures en décembre 2022) et la 2e période de l’appel 
+d’offres PPE2 Neutre (période de dépôt des candidatures en octobre 2023), une indexation des tarifs 
+de référence proposés par les lauréats en amont de la mise en service de l’installation (coefficient 
+d’indexation K), en plus de l’indexation par le coefficient L déjà existante107. Celle-ci doit permettre de 
+mieux protéger les producteurs contre le risque d’évolution du prix des matières premières et des coûts 
+de financement entre la désignation en tant que lauréat et la décision finale d’investissement (fixée de 
+manière normative à douze mois avant la mise en service de l’installation).  
+En appliquant le coefficient d’indexation K au prix moyen pondéré des dossiers retenus à la dernière 
+période de l’appel d’offres CRE4 PV Sol, soit 55,0 €/MWh, entre la date limite de dépôt des offres de 
+cette période (juillet 2021) et celle de la 5e période de l’appel d’offres PPE2 PV Sol (décembre 2023), 
+on obtient un tarif moyen de 75,3 €/MWh. Les tarifs des dossiers retenus à la dernière période PPE2 
+instruite début 2024 par la CRE sont donc plus élevés que les tarifs des dossiers retenus lors de la 
+dernière période CRE4 (de 8,8 %), même en tenant compte de la hausse des coûts reflétée par la 
+formule d’indexation. 
+L’indexation prévue par le coefficient K permet en théorie de capter l’impact d’une évolution du prix des 
+matières premières et des coûts de financement sur l’économie d’un projet, via le suivi d’indices 
+génériques qui ne portent cependant pas directement sur les produits finis payés par les porteurs de 
+projet (par exemple le coût d’un module photovoltaïque pour lequel il n’existe pas d’indice public à la 
+méthodologie transparente qui pourrait être utilisé108). Le prix de ces produits finis dépend également 
+d’autres aspects qui ne sont ainsi pas couverts par l’indexation notamment i) l’innovation technique et 
+l’efficacité au sein de la chaine de valeur ainsi que ii) l’évolution du taux de marge appliqué par les 
+différentes entreprises composant cette chaine de valeur. 
+En pratique, le coût des modules a largement chuté depuis plus d’un an et connait aujourd’hui un niveau 
+historiquement bas109 (en particulier écoulement de stocks de la part de la Chine), baisse que la formule 
+d’indexation actuelle ne permet pas bien de refléter. 
+ 
+ 
+106 Les prix présentés pour les précédents appels d’offres CRE4 sont les prix moyens pondérés non majorés, ne tenant pas 
+compte des bonus sur l’investissement participatif (+3 €/MWh) ou le financement participatif (+1 €/MWh) demandés par certains 
+candidats. Dans le cadre des appels d’offres PPE2, les bonus sur la rémunération ont été remplacés par des bonus sur la notation 
+: le prix n’est donc pas majoré. 
+107 Celle-ci s’applique annuellement à partir de la prise d’effet du contrat de complément de rémunération et vise à refléter 
+l’évolution annuelle des coûts d’exploitation. 
+108 Tout comme le coefficient K applicable aux centrales éoliennes terrestres n’utilise pas d’indice reflétant spécifiquement le coût 
+des turbines. 
+109 Cf. indices publiés par le site pvXchange qui font référence au sein de la filière : https://www.pvxchange.com/Price-Index. 
+
+===== page 66 =====
+Etat des lieux et premiers enseignements tirés à fin 2023 des résultats des appels 
+d’offres « PPE2 » éoliens terrestres et photovoltaïques 
+Septembre 2024 
+ 66/104 
+Par ailleurs, la tendance stable des tarifs observés lors des quatre dernières périodes n’est pas 
+cohérente avec celle observée en Allemagne (cf. Figure 24).  
+Les prochaines périodes permettront de confirmer que les différentes tendances à la baisse observées 
+se traduisent bien dans les résultats des appels d’offres. 
+ 
+4.7. Durée moyenne d’exploitation des projets retenus 
+La durée moyenne d’exploitation déclarée par les porteurs de projets retenus étant d’environ 31 ans110 
+(moyenne arithmétique), certains porteurs de projets pourront avoir recours à un contrat d’achat privé 
+ou « PPA » après l’échéance de leur contrat de soutien public (durée de vingt ans). A fin 2023, aucun 
+des parcs lauréats d’une période de l’appel d’offres PPE2 PV Sol ou de l’appel d’offres PPE2 Neutre 
+n’engendrait de charges de service public de l'énergie111. Il est cependant possible que les premiers 
+lauréats des appels d’offres soient déjà en service, mais aient choisi de commercialiser l’électricité 
+produite sur le marché, avant la signature de leur contrat de complément de rémunération, 
+conformément à la possibilité offerte par une série de cahiers des charges modificatifs publiés sur le 
+site de la CRE en 2022, dans un contexte de crise. 
+En comparaison, la quasi-totalité des installations photovoltaïques (toutes typologies au sol et sur 
+bâtiments confondues) examinées dans le cadre du rapport d’audit de la CRE d’avril 2014 susmentionné 
+avaient prévu de fonctionner 20 ans.  
+ 
+4.8. Coût des projets 
+Les données présentées dans les parties ci-dessous sont celles déclarées par les porteurs de projets 
+dans les plans d’affaires prévisionnels simplifiés des dossiers de candidature : il s’agit ainsi 
+principalement de montants prévisionnels et non réellement dépensés. Les montants présentés dans 
+les parties suivantes sont des moyennes arithmétiques. 
+ 
+4.8.1. Coûts d’investissement 
+Les coûts d’investissement ou CAPEX (pour « capital expenditure ») représentent la majeure partie des 
+coûts d’un parc photovoltaïque au sol, la filière étant, tout comme l’éolien à terre, fortement 
+capitalistique. 
+ 
+4.8.1.1. Répartition des dépenses d’investissement 
+La Figure 55 ci-dessous présente la répartition moyenne des principaux postes de coûts 
+d’investissement des installations retenues dans le cadre des appels d’offres PPE2 PV Sol et Neutre 
+(366 installations considérées112). La catégorisation des postes est définie par la CRE dans le plan 
+d’affaires soumis pour remplissage aux candidats des appels d’offres.  
+ 
+ 
+ 
+110 255 porteurs de projets sur 382 ont renseigné une durée prévisionnelle d’exploitation. 
+111 Données issues des déclarations de charge de service public de l’énergie constatées au titre de l’année 2023. 
+112 Les 15 dossiers portant sur des projets photovoltaïques au sol retenus dans le cadre de la première période de l’appel d’offres 
+PPE2 Neutre présentent une répartition des CAPEX différente (fusion des postes « Modules » et « Onduleurs » dans les plans 
+d’affaires) et ont donc été écartés de l’échantillon. Par ailleurs, un dossier retenu dans le cadre de la 5e période de l’appel d’offres 
+PPE2 PV Sol n’a pas fourni des informations suffisamment détaillées pour être considéré. 
+===== page 67 =====
+Etat des lieux et premiers enseignements tirés à fin 2023 des résultats des appels 
+d’offres « PPE2 » éoliens terrestres et photovoltaïques 
+Septembre 2024 
+ 67/104 
+ 
+Figure 55 : Répartition moyenne des CAPEX (920,2 €/kW) par poste de dépenses des dossiers 
+retenus dans le cadre des appels d’offres PPE2 – PV Sol 
+La ventilation présentée ci-dessus correspond à une moyenne sur l’ensemble du panel considéré. Il 
+convient en particulier de noter que le poids de certains postes de dépenses peut varier selon la taille 
+de l’installation ou l’année de candidature (cf. parties suivantes). Par ailleurs, les porteurs de projets ont 
+parfois indiqué des valeurs nulles pour certains postes de CAPEX. 
+L’achat des modules photovoltaïques constitue le principal poste de dépense. Il s’élève en moyenne à 
+25,5 % de l’investissement total. En comparaison, l’achat des structures représente 15,0 % de 
+l’investissement total et l’achat des onduleurs 4,0 % de l’investissement total.  
+Le montant du raccordement de l’installation au réseau public de distribution d’électricité est 
+extrêmement variable d’un projet à l’autre, en fonction de la proximité du réseau et des contraintes 
+locales (il varie de 4 à 495 €/kWc). En moyenne, ce poste d’investissement représente environ 12,6 % 
+de l’investissement total. 
+A des fins de précision : 
+• La catégorie « Autres électriques » correspond à l’achat du reste des composants du parc en 
+dehors des modules, onduleurs et éléments de structures. Ce poste représente en moyenne 
+16,0 % de l’investissement total (second poste le plus coûteux). 
+• La catégorie « Ingénierie et développement » regroupe l’ensemble des frais de développement 
+des projets, des études nécessaires et des coûts liés aux procédures administratives. Ce poste 
+représente en moyenne 8,0 % de l’investissement total. 
+• La catégorie « Génie civil » regroupe notamment les prestations de préparation du terrain et 
+des voies d’accès. Le niveau de ce poste dépend essentiellement des conditions locales 
+d’implantation du parc. Il représente en moyenne 7,1 % de l’investissement total. 
+• La catégorie « Autres postes » rassemble des coûts divers non explicités dans le plan d’affaires 
+type proposé par la CRE. Certains porteurs de projets ont indiqué les dépenses associées aux 
+niveaux déclarés : achat de titres, achat du terrain, aléas de chantier, mesures 
+compensatoires... Ces coûts divers représentent en moyenne 6,1 % de l’investissement total. 
+• La catégorie « frais financiers et légaux » correspond au paiement de l’ensemble des frais 
+légaux et financiers précédant la mise en service de l’installation (commissions bancaires pour 
+
+===== page 68 =====
+Etat des lieux et premiers enseignements tirés à fin 2023 des résultats des appels 
+d’offres « PPE2 » éoliens terrestres et photovoltaïques 
+Septembre 2024 
+ 68/104 
+la mise en place du prêt, intérêts intercalaires en phase de construction, blocages de fonds pour 
+le remboursement de la dette). Avec les catégories « Frais de transport » et « Sécurité », ces 
+trois catégories représentent environ 5,5 % de l’investissement total. 
+ 
+4.8.1.2. Niveau des dépenses d’investissement et évolution depuis fin 2021 
+La moyenne du niveau d’investissement total des projets photovoltaïques au sol retenus à l’appel 
+d’offres PPE2 PV Sol se situe entre 856,0 €/kWc en 2021 et 935,2 €/kWc en 2023.  
+En comparaison, les coûts d’investissement moyens des installations photovoltaïques au sol candidates 
+aux appels d’offres CRE4 entre 2017 et 2018 se situaient autour de 900 €/kWc113. 
+L’évolution à la hausse du prix moyen pondéré des projets retenus constatée entre 2021 et 2023 
+s’observe ainsi également sur les CAPEX déclarés dans les plans d’affaires. La CRE a ainsi pu 
+constater une augmentation des CAPEX totaux déclarés de + 9 % entre la 1ère période de l’appel d’offres 
+PPE2 PV Sol (période de candidature en décembre 2021) et la 5e période de ce même appel d’offres 
+(période de candidature en décembre 2023). 
+La Figure 56 présente l’évolution de la répartition des CAPEX s’agissant des dossiers retenus par année 
+de candidature (moyenne des données de toutes les périodes de candidature s’étant tenues par 
+année)114.  
+ 
+Figure 56 : Evolution de la répartition des CAPEX s’agissant des dossiers retenus (€/kWc) – PV 
+Sol 
+La hausse des coûts entre la 1e période de candidature en décembre 2021 et la 5e période de 
+candidature en décembre 2023 est remarquable notamment sur les postes suivants : les frais financiers 
+et légaux (+ 125 %), les frais de transport (+ 113 %) et le génie civil (+ 69 %). Au regard des parts des 
+postes dans les CAPEX totaux, c’est l’évolution des coûts du génie civil, de l’ingénierie et du 
+développement, du raccordement et des frais financiers et légaux qui portent la hausse des CAPEX 
+totaux. 
+ 
+ 
+113 Les installations de la famille 3 de l’appel d’offres CRE4 PV Sol, portant sur les ombrières de parking désormais soutenues 
+principalement via l’appel d’offres PPE2 PV Bâtiment, ont été retirées de l’analyse. 
+114 Une période de candidature en 2021, 2 en 2022 et 3 en 2023. 
+
+===== page 69 =====
+Etat des lieux et premiers enseignements tirés à fin 2023 des résultats des appels 
+d’offres « PPE2 » éoliens terrestres et photovoltaïques 
+Septembre 2024 
+ 69/104 
+En revanche le coût des modules a diminué de manière très significative (- 38 %). 
+Poste des CAPEX Part des CAPEX115 
+Evolution entre la 1ère (décembre 
+2021) et la 5e période (décembre 
+2023) 
+Modules 25,5 % - 38 % 
+Autres électriques 16,0 % + 12 % 
+Structures 15,0 % + 13 % 
+Raccordement 12,6 % + 32 % 
+Ingénierie et développement 8,0 % + 56 % 
+Génie Civil 7,1 % + 69 % 
+Autres postes 6,1 % + 49 % 
+Onduleurs 4,1 % + 10 % 
+Frais financiers et légaux 3,4 % + 125 % 
+Sécurité 1,1 % + 39 % 
+Frais de transport 1,0 % + 113 % 
+ 
+Il convient par ailleurs de noter que les données de CAPEX déclarées par les candidats ne permettent 
+pas d’identifier de forts effets d’échelle sur le coût global des projets photovoltaïques au sol, comme 
+pour les projets éoliens à terre. La figure ci-dessous présente la répartition des niveaux de CAPEX 
+déclarés selon la puissance installée des projets, pour les trois années de périodes de candidatures. 
+ 
+ 
+Figure 57 : Répartition des CAPEX selon la puissance installée des projets des dossiers retenus 
+aux appels d’offres PPE2 – PV Sol 
+ 
+4.8.1.3. Niveau des dépenses d’investissement selon le terrain d’implantation des installations 
+Par ailleurs, on constate une variation des niveaux moyens des CAPEX en fonction des sites 
+d'implantation des installations photovoltaïques au sol, comme illustré dans le tableau ci-dessous 
+(périodes des appels d’offres PPE2 PV Sol et Neutre s’étant tenues en 2023). 
+2023 Cas 1 Cas 2 Cas 2 bis Cas 3 
+Investissement 
+global (€/kWc) 905,2 948,6 917,7 942,4 
+ 
+ 
+115 Moyenne sur toutes les périodes d’appels d’offres PPE2 PV Sol et la 2nde période de l’appel d’offres PPE Neutre. 
+
+===== page 70 =====
+Etat des lieux et premiers enseignements tirés à fin 2023 des résultats des appels 
+d’offres « PPE2 » éoliens terrestres et photovoltaïques 
+Septembre 2024 
+ 70/104 
+Nombre de 
+dossiers116 47 28 15 154 
+ 
+ 
+Figure 58 : Répartition des CAPEX selon la typologie des projets des dossiers retenus aux 
+appels d’offres PPE2 (terrains d’implantation) – PV Sol  
+Les installations sur terrains dégradés (cas 3) présentent des CAPEX légèrement plus élevés (+ 4,1 %) 
+par rapport aux installations les moins chères, implantées sur les terrains du « cas 1 ». 
+Les installations photovoltaïques au sol sont globalement moins chères que celles sur bâtiments, avec 
+des coûts d’investissement plus bas d’environ – 25 % (en se focalisant sur les périodes des appels 
+d’offres PPE2 PV Sol, Neutre et PV Bâtiment qui se sont tenues en 2023). Ceci s’explique 
+principalement par un coût des structures plus important pour les installations sur bâtiments, lié à leurs 
+contraintes d’implantation (intégration à un bâtiment ou structures de type ombrières plus hautes que 
+les installations au sol). 
+ 
+4.8.2. Coûts d’exploitation et de maintenance et taxes 
+Les valeurs présentées dans cette section correspondent aux montants déclarés par les producteurs 
+pour la première année de fonctionnement de leurs installations. 
+ 
+4.8.2.1. Répartition des dépenses d’exploitation et de maintenance et des dépenses liées aux 
+taxes 
+Les coûts d’exploitation et de maintenance ou OPEX (pour « operational expenditure »), ainsi que les 
+taxes, représentent a contrario une part relativement faible des coûts complets des parcs 
+photovoltaïques au sol.  
+La Figure 59 ci-dessous présente la répartition moyenne des principaux postes d’OPEX des installations 
+retenues dans le cadre des appels d’offres PPE2 PV Sol et PPE2 Neutre. La catégorisation des postes 
+est définie par la CRE dans le plan d’affaires soumis pour remplissage aux candidats des appels 
+d’offres. Comme pour les CAPEX, le poids de certains postes de dépenses peut varier selon la taille de 
+l’installation ou l’année de candidature (cf. parties suivantes). 
+ 
+ 
+ 
+116 Pour certains dossiers, les porteurs de projets ont précisé que le terrain d’implantation était « mixte ». Ils ont ainsi été retirés 
+de l’échantillon. 
+
+===== page 71 =====
+Etat des lieux et premiers enseignements tirés à fin 2023 des résultats des appels 
+d’offres « PPE2 » éoliens terrestres et photovoltaïques 
+Septembre 2024 
+ 71/104 
+ 
+Figure 59 : Répartition moyenne des OPEX par poste de dépenses des dossiers retenus – PV 
+Sol 
+Les coûts d’opération et de maintenance technique des installations de production (« O&M ») 
+représentent en moyenne près d’un tiers de coût global des installations (32,5 %). Ce poste regroupe 
+généralement l’ensemble des frais liés au personnel intervenant sur site pour la maintenance et 
+l’entretien de l’installation ainsi que l’achat éventuel de pièces de rechange (module défaillant, onduleur 
+à remplacer). 
+Pour la très grande majorité des projets retenus (91,6 %), des loyers non nuls sont déclarés. Le loyer 
+est un poste qui présente d’importantes fluctuations d’un parc à l’autre : il varie ainsi de 0,2 €/kWc/an à 
+23,6 €/kWc/an sur l’ensemble du panel étudié. Le loyer représente en moyenne environ 17,5 % des 
+OPEX et constitue ainsi le second poste de dépenses. 
+Le troisième poste de dépenses est la fiscalité, hors imposition sur les sociétés. Pour les installations 
+photovoltaïques, la majeure partie de celle-ci réside dans l’imposition forfaitaire sur les entreprises de 
+réseaux (IFER). Cette taxe est applicable à toutes les installations photovoltaïques de puissance 
+supérieure ou égale à 100 kWc. Il s’agit d’un montant fixe par kWc de puissance installée revalorisé 
+chaque année et qui se situe depuis 2021 autour de 3-3,5 €/kWc117. Les producteurs de la filière 
+photovoltaïque sont également assujettis au paiement de la cotisation foncière des entreprises (CFE), 
+de la cotisation sur la valeur ajoutée des entreprises (CVAE), de la taxe foncière et de la contribution 
+sociale de solidarité des sociétés (C3S) ; ces taxes représentent environ 14,0 % des OPEX.  
+Par ailleurs, les producteurs bénéficiant d’un contrat de complément de rémunération supportent des 
+frais de commercialisation de l’électricité sur le marché. Ces frais (« frais de vente de l’électricité ») 
+recouvrent : 1) les coûts d’équilibrage, 2) les coûts d’accès aux marchés de l’énergie et de la capacité 
+ 
+ 
+117 3,21 €/kWc en 2021, 3,25 €/kWc en 2022, 3,39 €/kWc en 2023 et 3,48 €/kWc en 2024. 
+
+===== page 72 =====
+Etat des lieux et premiers enseignements tirés à fin 2023 des résultats des appels 
+d’offres « PPE2 » éoliens terrestres et photovoltaïques 
+Septembre 2024 
+ 72/104 
+et 3) les écarts au profil moyen de production (dits « écarts au M0 »). Ils représentent en moyenne 
+11,5 % des coûts d’exploitation. 
+Enfin, à des fins de précision : 
+• Les frais de gestion sont nécessaires pour assurer le bon fonctionnement et la durabilité de 
+l’installation sur le long terme. Ils englobent les frais de surveillance et supervision des 
+opérations (coûts liés à la surveillance constante des performances de l'installation, la collecte 
+de données, la gestion des opérations quotidiennes, …). Ils comportent par nature une part 
+importante de coûts fixes. Ils dépendent non seulement de la taille de l’installation considérée, 
+mais également de la taille du portefeuille d’installations de la société exploitante et donc de sa 
+capacité à réaliser des économies d’échelle via une gestion conjointe de ses différents parcs. 
+Ce poste représente en moyenne 11,4 % des coûts d’exploitation.  
+• L’exploitation d’un parc photovoltaïque au sol implique divers frais de fonctionnement, tels que 
+le paiement des factures pour la consommation d’électricité par les auxiliaires de production, 
+des commissaires aux comptes, des frais bancaires, de notaire etc. Les coûts d’opération des 
+parcs sont également parfois intégrés dans le poste « Autres postes » quand il n’est pas 
+possible de les isoler. Ces charges diverses représentent en moyenne environ 8,5 % des coûts 
+d’exploitation. 
+• Les frais annuels d’assurances (responsabilité civile, dommages aux biens ou encore perte 
+d’exploitation) représentent en moyenne moins de 5 % des coûts d’exploitation. Ils dépendent 
+notamment du nombre de services auxquels l’exploitant décide de souscrire, seule la 
+responsabilité civile étant obligatoire pour conclure le contrat d’accès au réseau public de 
+distribution. 
+ 
+4.8.2.2. Niveau des dépenses d’exploitation et de maintenance et des dépenses liées aux taxes 
+et évolution depuis fin 2021 
+Le niveau moyen des dépenses annuelles d’exploitation et de maintenance et des dépenses liées aux 
+taxes se situe entre 18,9 €/kWc/an pour les parcs dont les périodes de candidature se sont tenues en 
+2021 et 24,1 €/kWc/an pour les parcs dont les périodes de candidatures se sont tenues en 2023.  
+En comparaison, le niveau moyen des dépenses d’exploitation et de maintenance et les dépenses liées 
+aux taxes se situait autour de 25 €/kWc/an pour les installations photovoltaïques au sol candidates aux 
+appels d’offres CRE4 entre 2017 et 2018 selon le rapport de la CRE de février 2019118.  
+Ainsi les niveaux des dépenses d’exploitation et de maintenance et les dépenses liées aux taxes ont à 
+priori diminué entre 2018 et 2021. Cette tendance n’a pas perduré entre 2021 et 2023.  
+La Figure 60 ci-dessous présente l’évolution de la répartition des OPEX s’agissant des dossiers retenus 
+par année de candidature (moyenne des données de toutes les périodes de candidature s’étant tenues 
+par année)119. 
+ 
+ 
+118 Les installations de la famille 3 de l’appel d’offres CRE4 PV Sol, portant sur les ombrières de parking désormais soutenues 
+principalement via l’appel d’offres PPE2 PV Bâtiment, ont été retirées de l’analyse. 
+119 Une période de candidature en 2021, 2 en 2022 et 2 en 2023. 
+===== page 73 =====
+Etat des lieux et premiers enseignements tirés à fin 2023 des résultats des appels 
+d’offres « PPE2 » éoliens terrestres et photovoltaïques 
+Septembre 2024 
+ 73/104 
+ 
+Figure 60 : Evolution de la répartition des OPEX des installations retenues des appels d’offres 
+PPE2 portant sur le photovoltaïque au sol – PV Sol 
+Plus précisément, la CRE a pu constater une augmentation des OPEX déclarés de + 29 % entre la 1ère 
+période de l’appel d’offres PPE2 PV Sol (période de candidature en décembre 2021) et la 5e période de 
+ce même appel d’offres (période de candidature en décembre 2023). Cette augmentation est 
+principalement portée par les postes suivants :  
+• les frais de vente de l’électricité (multipliés par 3,5 en moyenne). Ceux-ci ont généralement deux 
+grandes composantes : les coûts d’équilibrage et la déviation par rapport au prix de marché de 
+M0. Ces deux composantes ont été amplifiées par l’augmentation et la volatilité du prix Spot 
+pendant la crise des prix de gros. Un grand nombre d’agrégateurs ont modifié leurs offres pour 
+proposer des frais d’agrégation en partie indexés sur les prix Spot ; 
+• les loyers (en hausse de + 45 % en moyenne) ; 
+• les frais d’opérations et de maintenance (en hausse de + 18 % en moyenne). 
+Par ailleurs, il convient de noter que le coût unitaire annuel de la maintenance semble décroître 
+légèrement lorsque la taille de l’installation augmente. Les systèmes photovoltaïques ne requièrent pas 
+ou que rarement de maintenance lourde ; l’essentiel des frais d’O&M repose sur le déplacement du ou 
+des opérateur(s) sur place pour des contrôles usuels (inspection visuelle, dépoussiérage des onduleurs, 
+inspection des boîtiers...) et donc sur une part importante de coûts fixes. 
+ 
+ 
+Figure 61 : Répartition des OPEX selon la puissance installée des projets des dossiers retenus 
+– PV Sol 
+
+===== page 74 =====
+Etat des lieux et premiers enseignements tirés à fin 2023 des résultats des appels 
+d’offres « PPE2 » éoliens terrestres et photovoltaïques 
+Septembre 2024 
+ 74/104 
+ 
+4.8.3. Financement 
+Les développeurs de la majorité des parcs photovoltaïques au sol du panel des lauréats des appels 
+d’offres PPE2 PV Sol et PPE2 Neutre prévoient un recours à un financement de projet classique120. La 
+Figure 62 ci-dessous présente le ratio entre dette et fonds propres de 379 projets photovoltaïques au 
+sol retenus121. 
+ 
+Figure 62 : Ensemble des projets retenus ordonnés selon leur part de fonds propres par année 
+de candidature – PV Sol 
+Le ratio moyen [dettes/(dettes +fonds propres)] (« gearing ») se situe autour de 70 %, tous projets 
+confondus. Il est ainsi plus élevé que pour les parcs éoliens à terre (60-65 %). Certains parcs bénéficient 
+d’un financement centralisé au niveau de leur maison mère ou de leur groupe (100% fonds propres), 
+prenant la forme soit d’une dette intragroupe assimilable à un apport en fonds propres, soit d’une dette 
+bancaire garantie par la maison mère autorisant un apport en fonds propres quasi nul. 14,2 % des 
+projets retenus déclarent un apport en dette nul. 
+La majorité des porteurs de projets déclarent contracter un emprunt (325 projets, soit 86 % des projets 
+de l’échantillon considéré). Sur ces 325 projets, plus de la moitié déclarent une durée d’emprunt 
+exactement égale à 20 ans, soit la durée de leur contrat de complément de rémunération. La durée 
+moyenne des emprunts est de 21 ans (similaire à l’éolien terrestre) et les durées déclarées vont de 3 à 
+24 ans.  
+Les taux d’emprunt varient entre 1,2 à 6,0 %122. Comme pour l’éolien terrestre, on observe une tendance 
+à la hausse très forte entre la 1ère période de l’appel d’offres PPE2 PV Sol fin 2021 (taux d’emprunt 
+moyen de 1,8 %) et la 5e période fin 2023 (taux d’emprunt moyen de 4,6 %).  
+En comparaison, le taux d’emprunt moyen issu du rapport d’audit de la CRE d’avril 2014 était estimé à 
+4,2 % pour les installations photovoltaïques (toutes typologies confondues), et celui du rapport de la 
+CRE de février 2019 relatif aux grandes installations photovoltaïques était estimé à 2,6 % pour les 
+installations photovoltaïques au sol candidates aux appels d’offres CRE4 entre 2017 et 2018. 
+ 
+ 
+120 Financement d’un projet par le biais d’une part de fonds propres et d’un ou plusieurs financements bancaires. 
+121 3 projets retenus n’ont pas transmis de données concernant leur financement. 
+122 Pour rappel, depuis la 3e période de l’appel d’offres PPE2 PV Sol (période de dépôt des candidatures en décembre 2021) et 
+la 2e période de l’appel d’offres PPE2 Neutre (période de dépôt des candidatures en octobre 2023), les cahiers des charges 
+prévoient une indexation des tarifs de référence pour permettre de mieux protéger les producteurs contre le risque d’évolution du 
+prix des matières premières, mais également des coûts de financement (prise en compte de l’évolution des taux de dettes) avant 
+la mise en service des projets. 
+
+===== page 75 =====
+Etat des lieux et premiers enseignements tirés à fin 2023 des résultats des appels 
+d’offres « PPE2 » éoliens terrestres et photovoltaïques 
+Septembre 2024 
+ 75/104 
+Le tableau ci-dessous présente l’évolution de la moyenne des taux d’emprunts, des durées d’emprunts 
+et du gearing123 entre 2021 et 2023 pour les 325 projets qui prévoient un financement en partie basé 
+sur de la dette. 
+ 2021 2022 2023 
+Taux d'emprunt (%) 1,8 3,3 4,6 
+Durée d'emprunt 
+(années) 20,4 20,1 20,9 
+Gearing (%) 80,8 80,3 80,8 
+  
+ 
+ 
+123 D’après les données indiquées par les porteurs de projet dans leurs plans d’affaires, la hausse forte des taux d’intérêt n’a pas 
+entrainé de modification du gearing, ce qui ne semble a priori pas évident. 

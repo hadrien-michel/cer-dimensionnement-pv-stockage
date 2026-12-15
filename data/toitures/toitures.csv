@@ -1,0 +1,10 @@
+nom,cleabs,lat,lon,nature,usage_1,emprise_m2,inclinaison_deg,aspect_pvgis_deg,surface_pan_m2,taux_utile,x_max_kwc,a_retenir,remarque
+mairie,BATIMENT0000002010033045,44.515993,5.214961,Indifférenciée,Commercial et services,142.8,20.0,-78.6,76.0,0.7,9.7,True,bâtiment BD TOPO le plus proche du point d'intérêt
+camping,BATIMENT0000002010028280,44.514887,5.213835,Indifférenciée,Commercial et services,50.1,20.0,-72.6,26.7,0.7,3.4,True,bâtiment BD TOPO le plus proche du point d'intérêt
+eglise,BATIMENT0000002010032911,44.516191,5.214972,Eglise,Religieux,346.5,20.0,13.3,184.4,0.7,23.5,False,exclue : contraintes patrimoniales
+ferme_hangar_1,BATIMENT0000002244781388,44.525811,5.219142,"Industriel, agricole ou commercial",Agricole,1767.1,10.0,8.1,897.2,0.7,114.2,True,hangar agricole
+ferme_hangar_2,BATIMENT0000002010033022,44.519989,5.219678,"Industriel, agricole ou commercial",Agricole,1384.7,10.0,-45.4,703.0,0.7,89.5,True,hangar agricole
+ferme_hangar_3,BATIMENT0000002010033023,44.519697,5.217173,"Industriel, agricole ou commercial",Agricole,1065.7,10.0,-69.5,541.1,0.7,68.9,True,hangar agricole
+ferme_hangar_4,BATIMENT0000002005846401,44.527763,5.219051,Serre,Agricole,724.4,10.0,69.9,367.8,0.7,46.8,True,hangar agricole
+ferme_hangar_5,BATIMENT0000002010033039,44.521641,5.215659,"Industriel, agricole ou commercial",Agricole,691.0,10.0,87.2,350.8,0.7,44.7,True,hangar agricole
+ferme_hangar_6,BATIMENT0000002005846400,44.527762,5.219199,Serre,Agricole,611.3,10.0,70.1,310.4,0.7,39.5,True,hangar agricole

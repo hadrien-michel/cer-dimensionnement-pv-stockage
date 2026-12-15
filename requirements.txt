@@ -1,0 +1,23 @@
+# Environnement EXACT testé (Windows 11, Python 3.14.5) : python -m pip install -r requirements.txt
+# Python 3.12 minimum (numpy, scipy). Bibliothèques utilisées directement :
+pandas==3.1.1
+numpy==2.5.5
+scipy==1.18.1
+matplotlib==3.11.2
+requests==2.34.2
+pypdf==7.2.0
+tabulate==0.10.0
+# Dépendances indirectes, figées elles aussi pour un environnement identique :
+certifi==2026.11.20
+charset-normalizer==3.5.3
+contourpy==1.4.0
+cycler==0.12.1
+fonttools==4.69.1
+idna==3.20
+kiwisolver==1.5.1
+packaging==26.4
+pillow==13.0.0
+pyparsing==3.3.3
+python-dateutil==4.0.0
+tzdata==2026.6
+urllib3==2.8.0

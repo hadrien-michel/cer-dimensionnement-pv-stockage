@@ -1,0 +1,15 @@
+# environnement
+.venv/
+__pycache__/
+*.pyc
+.env
+
+# fichiers recréés par lancer.bat / lancer.sh
+data/resultats/
+data/charges/
+data/pv/
+
+# téléchargements bruts (telecharger_donnees)
+data/brut/
+data/pvgis/json/
+data/enedis/courbes_fictives/
